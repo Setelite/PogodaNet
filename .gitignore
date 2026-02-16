@@ -1,0 +1,17 @@
+# Xcode
+build/
+DerivedData/
+DerivedDataLocal/
+*.xcworkspace
+!default.xcworkspace
+*.xcuserdata
+*.xcuserstate
+
+# SwiftPM
+.build/
+
+# CocoaPods
+Pods/
+
+# macOS
+.DS_Store

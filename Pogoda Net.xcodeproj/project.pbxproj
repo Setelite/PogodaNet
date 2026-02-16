@@ -1,0 +1,535 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7D1D09832F3A442500C2238E /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D1D09822F3A442500C2238E /* MainViewController.swift */; };
+		7D1D098B2F3B6F2600C2238E /* CityWeatherViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D1D098A2F3B6F2200C2238E /* CityWeatherViewController.swift */; };
+		7D1D098D2F3B714500C2238E /* Weather.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D1D098C2F3B713500C2238E /* Weather.swift */; };
+		7D1D098F2F3B715D00C2238E /* CityWeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D1D098E2F3B715900C2238E /* CityWeatherViewModel.swift */; };
+		7D1D09992F3CE2C200C2238E /* CurrentLocationWeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D1D09982F3CE2BF00C2238E /* CurrentLocationWeatherViewModel.swift */; };
+		7DF9F4D32F3E1AE800988E49 /* CityStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DF9F4D22F3E1AE500988E49 /* CityStorage.swift */; };
+		7DF9F4D52F3E1F9900988E49 /* WeatherViewModelProtocol.swift .swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DF9F4D42F3E1F9500988E49 /* WeatherViewModelProtocol.swift .swift */; };
+		A10000012F50000100AAA001 /* PogodaWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A10000022F50000100AAA001 /* PogodaWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A10000052F50000100AAA001 /* PogodaWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000032F50000100AAA001 /* PogodaWidget.swift */; };
+		A10000062F50000100AAA001 /* PogodaWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000042F50000100AAA001 /* PogodaWidgetBundle.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A10000072F50000100AAA001 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A10000012F50000100AAA001 /* PogodaWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXContainerItemProxy section */
+		A10000182F50000100AAA001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7DB164792F38ED5000ECFEA2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A100000C2F50000100AAA001;
+			remoteInfo = PogodaWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7D1D09822F3A442500C2238E /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		7D1D098A2F3B6F2200C2238E /* CityWeatherViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityWeatherViewController.swift; sourceTree = "<group>"; };
+		7D1D098C2F3B713500C2238E /* Weather.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Weather.swift; sourceTree = "<group>"; };
+		7D1D098E2F3B715900C2238E /* CityWeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityWeatherViewModel.swift; sourceTree = "<group>"; };
+		7D1D09982F3CE2BF00C2238E /* CurrentLocationWeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentLocationWeatherViewModel.swift; sourceTree = "<group>"; };
+		7DB164812F38ED5000ECFEA2 /* Pogoda Net.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Pogoda Net.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DF9F4D22F3E1AE500988E49 /* CityStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityStorage.swift; sourceTree = "<group>"; };
+		7DF9F4D42F3E1F9500988E49 /* WeatherViewModelProtocol.swift .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeatherViewModelProtocol.swift .swift"; sourceTree = "<group>"; };
+		A10000022F50000100AAA001 /* PogodaWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PogodaWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000032F50000100AAA001 /* PogodaWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PogodaWidget.swift; sourceTree = "<group>"; };
+		A10000042F50000100AAA001 /* PogodaWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PogodaWidgetBundle.swift; sourceTree = "<group>"; };
+		A100000B2F50000100AAA001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7DB164832F38ED5000ECFEA2 /* Pogoda Net */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Pogoda Net";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7DB1647E2F38ED5000ECFEA2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A100000E2F50000100AAA001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7DB164782F38ED5000ECFEA2 = {
+			isa = PBXGroup;
+			children = (
+				7DF9F4D42F3E1F9500988E49 /* WeatherViewModelProtocol.swift .swift */,
+				7DF9F4D22F3E1AE500988E49 /* CityStorage.swift */,
+				7D1D09982F3CE2BF00C2238E /* CurrentLocationWeatherViewModel.swift */,
+				7D1D098E2F3B715900C2238E /* CityWeatherViewModel.swift */,
+				7D1D098C2F3B713500C2238E /* Weather.swift */,
+				7D1D098A2F3B6F2200C2238E /* CityWeatherViewController.swift */,
+				7D1D09822F3A442500C2238E /* MainViewController.swift */,
+				7DB164832F38ED5000ECFEA2 /* Pogoda Net */,
+				A100000A2F50000100AAA001 /* PogodaWidgetExtension */,
+				7DB164822F38ED5000ECFEA2 /* Products */,
+			);
+			sourceTree = "<group>";
+			usesTabs = 0;
+		};
+		7DB164822F38ED5000ECFEA2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7DB164812F38ED5000ECFEA2 /* Pogoda Net.app */,
+				A10000022F50000100AAA001 /* PogodaWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A100000A2F50000100AAA001 /* PogodaWidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				A10000032F50000100AAA001 /* PogodaWidget.swift */,
+				A10000042F50000100AAA001 /* PogodaWidgetBundle.swift */,
+				A100000B2F50000100AAA001 /* Info.plist */,
+			);
+			path = PogodaWidgetExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7DB164802F38ED5000ECFEA2 /* Pogoda Net */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DB1648C2F38ED5300ECFEA2 /* Build configuration list for PBXNativeTarget "Pogoda Net" */;
+			buildPhases = (
+				7DB1647D2F38ED5000ECFEA2 /* Sources */,
+				7DB1647E2F38ED5000ECFEA2 /* Frameworks */,
+				7DB1647F2F38ED5000ECFEA2 /* Resources */,
+				A10000072F50000100AAA001 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A10000192F50000100AAA001 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7DB164832F38ED5000ECFEA2 /* Pogoda Net */,
+			);
+			name = "Pogoda Net";
+			packageProductDependencies = (
+			);
+			productName = "Pogoda Net";
+			productReference = 7DB164812F38ED5000ECFEA2 /* Pogoda Net.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A100000C2F50000100AAA001 /* PogodaWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000162F50000100AAA001 /* Build configuration list for PBXNativeTarget "PogodaWidget" */;
+			buildPhases = (
+				A100000D2F50000100AAA001 /* Sources */,
+				A100000E2F50000100AAA001 /* Frameworks */,
+				A100000F2F50000100AAA001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PogodaWidget;
+			packageProductDependencies = (
+			);
+			productName = PogodaWidget;
+			productReference = A10000022F50000100AAA001 /* PogodaWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXTargetDependency section */
+		A10000192F50000100AAA001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A100000C2F50000100AAA001 /* PogodaWidget */;
+			targetProxy = A10000182F50000100AAA001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXProject section */
+		7DB164792F38ED5000ECFEA2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					7DB164802F38ED5000ECFEA2 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					A100000C2F50000100AAA001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 7DB1647C2F38ED5000ECFEA2 /* Build configuration list for PBXProject "Pogoda Net" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7DB164782F38ED5000ECFEA2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7DB164822F38ED5000ECFEA2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7DB164802F38ED5000ECFEA2 /* Pogoda Net */,
+				A100000C2F50000100AAA001 /* PogodaWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7DB1647F2F38ED5000ECFEA2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A100000F2F50000100AAA001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7DB1647D2F38ED5000ECFEA2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D1D098B2F3B6F2600C2238E /* CityWeatherViewController.swift in Sources */,
+				7D1D09992F3CE2C200C2238E /* CurrentLocationWeatherViewModel.swift in Sources */,
+				7DF9F4D32F3E1AE800988E49 /* CityStorage.swift in Sources */,
+				7DF9F4D52F3E1F9900988E49 /* WeatherViewModelProtocol.swift .swift in Sources */,
+				7D1D098F2F3B715D00C2238E /* CityWeatherViewModel.swift in Sources */,
+				7D1D098D2F3B714500C2238E /* Weather.swift in Sources */,
+				7D1D09832F3A442500C2238E /* MainViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A100000D2F50000100AAA001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000052F50000100AAA001 /* PogodaWidget.swift in Sources */,
+				A10000062F50000100AAA001 /* PogodaWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7DB1648A2F38ED5300ECFEA2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7Y9FQ552PV;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7DB1648B2F38ED5300ECFEA2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7Y9FQ552PV;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7DB1648D2F38ED5300ECFEA2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Pogoda Net/PogodaNet.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Y9FQ552PV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Pogoda-Net-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Pogoda Net";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.weather";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Wowgorno.Pogoda-Net";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7DB1648E2F38ED5300ECFEA2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Pogoda Net/PogodaNet.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Y9FQ552PV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Pogoda-Net-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Pogoda Net";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.weather";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Wowgorno.Pogoda-Net";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A10000122F50000100AAA001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PogodaWidgetExtension/PogodaWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Y9FQ552PV;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PogodaWidgetExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Wowgorno.Pogoda-Net.Widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A10000132F50000100AAA001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PogodaWidgetExtension/PogodaWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Y9FQ552PV;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PogodaWidgetExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Wowgorno.Pogoda-Net.Widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7DB1647C2F38ED5000ECFEA2 /* Build configuration list for PBXProject "Pogoda Net" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DB1648A2F38ED5300ECFEA2 /* Debug */,
+				7DB1648B2F38ED5300ECFEA2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7DB1648C2F38ED5300ECFEA2 /* Build configuration list for PBXNativeTarget "Pogoda Net" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DB1648D2F38ED5300ECFEA2 /* Debug */,
+				7DB1648E2F38ED5300ECFEA2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000162F50000100AAA001 /* Build configuration list for PBXNativeTarget "PogodaWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000122F50000100AAA001 /* Debug */,
+				A10000132F50000100AAA001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7DB164792F38ED5000ECFEA2 /* Project object */;
+}
