@@ -169,6 +169,8 @@ struct PogodaWidget: Widget {
     }
 }
 
+
+
 private extension PogodaWidgetEntry {
     static let sample = PogodaWidgetEntry(
         date: Date(),
