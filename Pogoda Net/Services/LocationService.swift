@@ -62,6 +62,29 @@ final class LocationService: NSObject, LocationServiceProtocol {
             onError?(LocationServiceError.permissionDenied)
         }
     }
+
+    func startUpdatingLocation() {
+        switch locationManager.authorizationStatus {
+        case .authorizedWhenInUse, .authorizedAlways:
+            locationManager.startUpdatingLocation()
+        case .notDetermined:
+            requestPermission { [weak self] granted in
+                guard granted else {
+                    self?.onError?(LocationServiceError.permissionDenied)
+                    return
+                }
+                self?.locationManager.startUpdatingLocation()
+            }
+        case .denied, .restricted:
+            onError?(LocationServiceError.permissionDenied)
+        @unknown default:
+            onError?(LocationServiceError.permissionDenied)
+        }
+    }
+
+    func stopUpdatingLocation() {
+        locationManager.stopUpdatingLocation()
+    }
 }
 
 // MARK: - CLLocationManagerDelegate

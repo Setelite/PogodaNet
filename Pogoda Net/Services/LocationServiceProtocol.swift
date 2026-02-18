@@ -13,4 +13,11 @@ protocol LocationServiceProtocol: AnyObject {
 
     func requestPermission(completion: @escaping (Bool) -> Void)
     func requestLocation()
+    func startUpdatingLocation()
+    func stopUpdatingLocation()
+}
+
+extension LocationServiceProtocol {
+    func startUpdatingLocation() {}
+    func stopUpdatingLocation() {}
 }
