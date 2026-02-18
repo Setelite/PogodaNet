@@ -360,6 +360,13 @@ final class MainViewController: UIViewController {
         )
         menuContentStack.addArrangedSubview(settingsRow)
 
+        let mapRow = makeMenuActionRow(
+            title: "Карта",
+            symbol: "map",
+            action: #selector(openMapFromMenu)
+        )
+        menuContentStack.addArrangedSubview(mapRow)
+
         let forecastTitle = UILabel()
         forecastTitle.text = "Ежедневный прогноз"
         forecastTitle.font = .systemFont(ofSize: 19, weight: .semibold)
@@ -637,6 +644,12 @@ final class MainViewController: UIViewController {
     @objc private func openSettingsFromMenu() {
         closeMenu(animated: true)
         let controller = SettingsViewController()
+        navigationController?.pushViewController(controller, animated: true)
+    }
+
+    @objc private func openMapFromMenu() {
+        closeMenu(animated: true)
+        let controller = MapViewController()
         navigationController?.pushViewController(controller, animated: true)
     }
 
